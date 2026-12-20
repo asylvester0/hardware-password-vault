@@ -66,3 +66,20 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+
+# --- Secrets: never commit these ---
+*.pem
+*.key
+secrets.h
+secrets.*
+.env
+keys/
+
+# --- Build output ---
+build/
+.pio/
+.vscode/
+*.elf
+*.bin
+*.map
